@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Great Kicks Store — Bikin Step Makin Standout</title>
+  <meta name="description" content="Great Kicks Store: Destinasi utama sneakers kasual modern, 100% original, dan stylish. Bikin Step Makin Standout." />
+  <link rel="icon" type="image/png" href="assets/images/logo-great-kicks-store.png" />
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0C2545',
+              dark: '#07172C',
+              light: '#163A66'
+            },
+            teal: {
+              brand: '#1E8294',
+              light: '#29A0B5'
+            },
+            beige: {
+              DEFAULT: '#C9AE82',
+              light: '#F7F6F1',
+              soft: '#EFECE3'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-beige-light text-navy antialiased selection:bg-teal-brand selection:text-white">
+
+  <!-- Navbar -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-beige-light/85 backdrop-blur-md border-b border-navy/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <img src="assets/images/logo-great-kicks-store.png" alt="Logo Great Kicks Store" class="h-11 w-auto object-contain transition-transform duration-300 group-hover:scale-105" />
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-navy/80">
+        <a href="#katalog" class="hover:text-teal-brand transition-colors">Koleksi</a>
+        <a href="#kampanye" class="hover:text-teal-brand transition-colors">Campaign</a>
+        <a href="#brand-dna" class="hover:text-teal-brand transition-colors">Brand Identity</a>
+        <a href="#keller" class="hover:text-teal-brand transition-colors">6 Kriteria Keller</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#katalog" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-navy text-white text-sm font-semibold hover:bg-teal-brand transition-colors shadow-sm">
+          <span>Shop Now</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+        <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-xl text-navy hover:bg-navy/5">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-beige-light border-b border-navy/10 px-6 py-4 space-y-3">
+      <a href="#katalog" class="block py-2 text-sm font-semibold text-navy hover:text-teal-brand">Koleksi Sneakers</a>
+      <a href="#kampanye" class="block py-2 text-sm font-semibold text-navy hover:text-teal-brand">Campaign Poster</a>
+      <a href="#brand-dna" class="block py-2 text-sm font-semibold text-navy hover:text-teal-brand">Brand Identity & Rasionalisasi</a>
+      <a href="#keller" class="block py-2 text-sm font-semibold text-navy hover:text-teal-brand">Evaluasi 6 Kriteria Keller</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-28 px-5 sm:px-8 relative overflow-hidden">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-7">
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-navy/10 shadow-xs">
+          <span class="w-2 h-2 rounded-full bg-teal-brand"></span>
+          <span class="text-xs font-bold uppercase tracking-wider text-navy/80">Sneakers For Every Journey</span>
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-navy leading-[1.12]">
+          Step Up Your Style. <br />
+          <span class="text-teal-brand">Bikin Step Makin Standout.</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-navy/75 max-w-xl leading-relaxed">
+          Destinasi kurasi sneakers multi-brand <strong>100% Original</strong> dengan desain modern, kasual, dan harga bersahabat untuk menemani setiap langkah gaya hidupmu.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-1">
+          <a href="#katalog" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-navy text-white font-semibold text-sm hover:bg-teal-brand transition-all shadow-md hover:shadow-lg">
+            <span>Jelajahi Koleksi</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <a href="#brand-dna" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-navy border border-navy/15 font-semibold text-sm hover:border-navy transition-colors">
+            <span>Konsep & Filosofi Brand</span>
+          </a>
+        </div>
+
+        <!-- Value Pillars -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-navy/10 max-w-lg">
+          <div>
+            <p class="font-display font-bold text-lg text-navy">100%</p>
+            <p class="text-xs text-navy/65 font-medium">Authentic Original</p>
+          </div>
+          <div>
+            <p class="font-display font-bold text-lg text-navy">Fast</p>
+            <p class="text-xs text-navy/65 font-medium">Delivery & Dispatch</p>
+          </div>
+          <div>
+            <p class="font-display font-bold text-lg text-navy">Easy</p>
+            <p class="text-xs text-navy/65 font-medium">Shopping Experience</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Showcase -->
+      <div class="lg:col-span-5">
+        <div class="relative bg-white rounded-3xl p-6 sm:p-8 border border-navy/10 shadow-xl">
+          <div class="flex items-center justify-between mb-6">
+            <span class="text-xs font-bold uppercase tracking-widest text-beige bg-navy px-3 py-1 rounded-full">Official Brand Mark</span>
+            <span class="text-xs font-semibold text-navy/50">#StandoutWithGKS</span>
+          </div>
+          
+          <div class="bg-beige-light rounded-2xl p-8 flex items-center justify-center border border-navy/5">
+            <img src="assets/images/logo-great-kicks-store.png" alt="Great Kicks Store Logo" class="w-full max-w-[300px] h-auto object-contain" />
+          </div>
+
+          <div class="mt-6 grid grid-cols-3 gap-2.5 text-center">
+            <div class="bg-beige-light/80 rounded-xl py-2.5 px-2">
+              <span class="block text-xs font-bold text-navy">Casual</span>
+              <span class="text-[11px] text-navy/60">Effortless</span>
+            </div>
+            <div class="bg-beige-light/80 rounded-xl py-2.5 px-2">
+              <span class="block text-xs font-bold text-navy">Modern</span>
+              <span class="text-[11px] text-navy/60">Trendy</span>
+            </div>
+            <div class="bg-beige-light/80 rounded-xl py-2.5 px-2">
+              <span class="block text-xs font-bold text-navy">Stylish</span>
+              <span class="text-[11px] text-navy/60">Confident</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Katalog Pilihan (Berdasarkan Produk di Poster) -->
+  <section id="katalog" class="py-20 px-5 sm:px-8 bg-white border-y border-navy/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-teal-brand">Curated Lineup</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy mt-1">Koleksi Sneakers Pilihan</h2>
+        </div>
+        <p class="text-sm text-navy/70 max-w-md">
+          Kurasi siluet klasik hingga modern dari berbagai brand ternama. Dirancang untuk pria dan wanita usia 15–40 tahun yang mengutamakan kenyamanan dan gaya.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+        <!-- Card 1 -->
+        <article class="group rounded-2xl bg-beige-light border border-navy/10 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-navy text-white">Classic Terrace</span>
+              <span class="text-xs font-semibold text-teal-brand">100% Original</span>
+            </div>
+            <div class="h-44 rounded-xl bg-white border border-navy/5 flex items-center justify-center p-4 mb-5 overflow-hidden">
+              <img src="assets/images/uts-poster-great-kicks-store.jpg" alt="Adidas Samba OG" class="w-full h-full object-cover object-[50%_52%] scale-150 group-hover:scale-160 transition-transform duration-500" />
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy">Adidas Samba OG</h3>
+            <p class="text-sm text-navy/70 mt-1.5">Siluet ikonik dengan aksen 3-stripes klasik dan gum sole yang *effortless* untuk dipadukan dengan outfit harian.</p>
+          </div>
+          <div class="px-6 py-4 bg-white/70 border-t border-navy/10 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-navy/50 block">Mulai dari</span>
+              <span class="font-display font-bold text-base text-navy">Rp 1.850.000</span>
+            </div>
+            <button onclick="openOrderModal('Adidas Samba OG')" class="px-4 py-2 rounded-full bg-navy text-white text-xs font-semibold hover:bg-teal-brand transition-colors">
+              Pesan Sekarang
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="group rounded-2xl bg-beige-light border border-navy/10 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-teal-brand text-white">High-Top Icon</span>
+              <span class="text-xs font-semibold text-teal-brand">100% Original</span>
+            </div>
+            <div class="h-44 rounded-xl bg-white border border-navy/5 flex items-center justify-center p-4 mb-5 overflow-hidden">
+              <img src="assets/images/uts-poster-great-kicks-store.jpg" alt="Air Jordan 1 Mid Monochrome" class="w-full h-full object-cover object-[22%_72%] scale-150 group-hover:scale-160 transition-transform duration-500" />
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy">Air Jordan 1 High Monochrome</h3>
+            <p class="text-sm text-navy/70 mt-1.5">Karakter *street style* yang tegas dan *confident*. Pilihan tepat untuk tampil mencolok di setiap kesempatan.</p>
+          </div>
+          <div class="px-6 py-4 bg-white/70 border-t border-navy/10 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-navy/50 block">Mulai dari</span>
+              <span class="font-display font-bold text-base text-navy">Rp 2.290.000</span>
+            </div>
+            <button onclick="openOrderModal('Air Jordan 1 High Monochrome')" class="px-4 py-2 rounded-full bg-navy text-white text-xs font-semibold hover:bg-teal-brand transition-colors">
+              Pesan Sekarang
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="group rounded-2xl bg-beige-light border border-navy/10 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-beige text-navy">Daily Court</span>
+              <span class="text-xs font-semibold text-teal-brand">100% Original</span>
+            </div>
+            <div class="h-44 rounded-xl bg-white border border-navy/5 flex items-center justify-center p-4 mb-5 overflow-hidden">
+              <img src="assets/images/uts-poster-great-kicks-store.jpg" alt="Puma Court Classic" class="w-full h-full object-cover object-[76%_72%] scale-150 group-hover:scale-160 transition-transform duration-500" />
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy">Puma Court Retro</h3>
+            <p class="text-sm text-navy/70 mt-1.5">Desain bersih, adaptif, dan nyaman dipakai seharian—dari aktivitas kampus, kerja, hingga nongkrong santai.</p>
+          </div>
+          <div class="px-6 py-4 bg-white/70 border-t border-navy/10 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-navy/50 block">Mulai dari</span>
+              <span class="font-display font-bold text-base text-navy">Rp 1.150.000</span>
+            </div>
+            <button onclick="openOrderModal('Puma Court Retro')" class="px-4 py-2 rounded-full bg-navy text-white text-xs font-semibold hover:bg-teal-brand transition-colors">
+              Pesan Sekarang
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campaign Poster Showcase -->
+  <section id="kampanye" class="py-20 px-5 sm:px-8">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5">
+        <div class="rounded-3xl overflow-hidden border border-navy/15 shadow-xl bg-white p-3">
+          <img src="assets/images/uts-poster-great-kicks-store.jpg" alt="Poster Promosi Great Kicks Store" class="w-full h-auto rounded-2xl object-cover" />
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-6">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-brand">Visual Campaign</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy leading-tight">
+          Sneakers For Every Journey
+        </h2>
+        <p class="text-navy/75 leading-relaxed">
+          Kampanye visual <strong>Great Kicks Store</strong> memadukan tipografi dinamis dengan palet warna <strong>Navy Blue</strong>, <strong>Teal</strong>, dan <strong>Warm Beige</strong> untuk mencerminkan energi anak muda urban yang ekspresif namun tetap berkelas.
+        </p>
+
+        <div class="grid sm:grid-cols-3 gap-4 pt-2">
+          <div class="bg-white p-5 rounded-2xl border border-navy/10">
+            <div class="w-9 h-9 rounded-xl bg-navy/5 text-navy flex items-center justify-center mb-3 font-bold">01</div>
+            <h3 class="font-bold text-sm text-navy">100% Original</h3>
+            <p class="text-xs text-navy/65 mt-1">Kurasi produk autentik dengan standar kualitas tanpa kompromi.</p>
+          </div>
+          <div class="bg-white p-5 rounded-2xl border border-navy/10">
+            <div class="w-9 h-9 rounded-xl bg-teal-brand/10 text-teal-brand flex items-center justify-center mb-3 font-bold">02</div>
+            <h3 class="font-bold text-sm text-navy">Fast Delivery</h3>
+            <p class="text-xs text-navy/65 mt-1">Pengiriman cepat dan aman hingga ke depan pintu rumahmu.</p>
+          </div>
+          <div class="bg-white p-5 rounded-2xl border border-navy/10">
+            <div class="w-9 h-9 rounded-xl bg-beige/25 text-navy flex items-center justify-center mb-3 font-bold">03</div>
+            <h3 class="font-bold text-sm text-navy">Easy Shopping</h3>
+            <p class="text-xs text-navy/65 mt-1">Proses pemesanan praktis lewat website dan kanal sosial resmi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Identity & Rasionalisasi (Dari Dokumen Tugas 1) -->
+  <section id="brand-dna" class="py-20 px-5 sm:px-8 bg-navy text-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-beige">Strategy Brand Communication</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Brand Identity & Rasionalisasi Konsep</h2>
+        <p class="text-white/75 text-sm sm:text-base mt-3 leading-relaxed">
+          Setiap elemen identitas <strong>Great Kicks Store</strong> dirumuskan dengan alasan komunikasi yang terukur: menghubungkan Nama &rarr; Karakter &rarr; Logo &rarr; Tagline.
+        </p>
+      </div>
+
+      <!-- Brand Identity Sheet Grid -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <span class="text-xs uppercase tracking-wider text-beige font-semibold">Nama Brand</span>
+          <h3 class="font-display text-xl font-bold mt-1">Great Kicks Store</h3>
+          <p class="text-xs text-white/70 mt-2 leading-relaxed">
+            <strong>Great</strong> (kualitas unggul), <strong>Kicks</strong> (budaya urban & street style), dan <strong>Store</strong> (destinasi utama yang solutif).
+          </p>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <span class="text-xs uppercase tracking-wider text-beige font-semibold">Tagline</span>
+          <h3 class="font-display text-xl font-bold mt-1">“Bikin Step Makin Standout”</h3>
+          <p class="text-xs text-white/70 mt-2 leading-relaxed">
+            Kata <em>“step”</em> mewakili setiap langkah dan keputusan gaya hidup konsumen untuk tampil percaya diri dan berbeda.
+          </p>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <span class="text-xs uppercase tracking-wider text-beige font-semibold">Target Konsumen</span>
+          <h3 class="font-display text-xl font-bold mt-1">Pria & Wanita (15–40 Thn)</h3>
+          <p class="text-xs text-white/70 mt-2 leading-relaxed">
+            Pencari sepatu kasual berkualitas tinggi dengan desain modern dan harga yang bersahabat.
+          </p>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <span class="text-xs uppercase tracking-wider text-beige font-semibold">Brand Character</span>
+          <h3 class="font-display text-xl font-bold mt-1">Casual, Modern, Stylish</h3>
+          <p class="text-xs text-white/70 mt-2 leading-relaxed">
+            Didukung 5 persona komunikasi: <em>Expressive, Effortless, Confident, Adaptive,</em> dan <em>Trendy</em>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Anatomi & Filosofi Logo -->
+      <div class="grid lg:grid-cols-12 gap-8 bg-white/5 border border-white/10 rounded-3xl p-6 sm:p-10 items-center">
+        <div class="lg:col-span-5 bg-beige-light rounded-2xl p-8 flex flex-col items-center justify-center">
+          <img src="assets/images/logo-great-kicks-store.png" alt="Anatomi Logo Great Kicks Store" class="w-full max-w-[260px] h-auto" />
+          <div class="flex items-center gap-4 mt-6">
+            <div class="flex items-center gap-2">
+              <span class="w-4 h-4 rounded-full bg-navy border border-black/10"></span>
+              <span class="text-xs font-bold text-navy">Navy Blue</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-4 h-4 rounded-full bg-beige border border-black/10"></span>
+              <span class="text-xs font-bold text-navy">Warm Beige</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-5">
+          <h3 class="font-display text-2xl font-bold text-white">Filosofi Visual & Warna Logo</h3>
+          <ul class="space-y-4 text-sm text-white/80">
+            <li class="flex gap-3.5">
+              <span class="w-6 h-6 rounded-full bg-beige text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+              <div>
+                <strong class="text-white">Tipografi Melengkung Kontur Sepatu:</strong> Susunan huruf “GREAT KICKS” membentuk siluet sepatu yang melambangkan kreativitas, kerapian, dan perhatian detail pada setiap kurasi produk.
+              </div>
+            </li>
+            <li class="flex gap-3.5">
+              <span class="w-6 h-6 rounded-full bg-beige text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+              <div>
+                <strong class="text-white">Sol Sepatu “STORE” yang Kokoh:</strong> Menjadi fondasi bagian bawah yang melambangkan komitmen toko sebagai penopang utama kebutuhan fashion harian konsumen.
+              </div>
+            </li>
+            <li class="flex gap-3.5">
+              <span class="w-6 h-6 rounded-full bg-beige text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+              <div>
+                <strong class="text-white">Psikologi Dua Warna:</strong> <em>Navy Blue</em> merepresentasikan kedewasaan, kepercayaan diri, ketahanan, dan kesan <em>cool</em>; <em>Beige</em> melambangkan fleksibilitas, kenyamanan, dan kehangatan.
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Evaluasi 6 Kriteria Keller -->
+  <section id="keller" class="py-20 px-5 sm:px-8 bg-beige-light">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-brand">Brand Equity Audit</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy mt-1">Evaluasi 6 Kriteria Elemen Merek Keller</h2>
+        <p class="text-sm text-navy/70 mt-2">Landasan akademik perancangan identitas Great Kicks Store agar kuat secara komersial maupun komunikasi.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-navy/10 shadow-xs">
+          <span class="text-xs font-bold text-teal-brand uppercase">01. Memorable</span>
+          <h3 class="font-display text-lg font-bold text-navy mt-1">Mudah Diingat</h3>
+          <p class="text-sm text-navy/70 mt-2 leading-relaxed">Rima “Great Kicks” pas di lidah, dipadukan tagline bahasa sehari-hari <em>“Bikin Step Makin Standout”</em> yang singkat dan <em>catchy</em>.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-navy/10 shadow-xs">
+          <span class="text-xs font-bold text-teal-brand uppercase">02. Meaningful</span>
+          <h3 class="font-display text-lg font-bold text-navy mt-1">Bermakna Relevan</h3>
+          <p class="text-sm text-navy/70 mt-2 leading-relaxed">Siluet sepatu pada logo langsung mengomunikasikan kategori produk, sementara tagline menjawab kebutuhan psikologis tampil percaya diri.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-navy/10 shadow-xs">
+          <span class="text-xs font-bold text-teal-brand uppercase">03. Likable</span>
+          <h3 class="font-display text-lg font-bold text-navy mt-1">Disukai Konsumen</h3>
+          <p class="text-sm text-navy/70 mt-2 leading-relaxed">Gaya visual modern-estetik dengan sapaan akrab yang relevan bagi segmen usia 15–40 tahun.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-navy/10 shadow-xs">
+          <span class="text-xs font-bold text-teal-brand uppercase">04. Transferable</span>
+          <h3 class="font-display text-lg font-bold text-navy mt-1">Fleksibel Lintas Media</h3>
+          <p class="text-sm text-navy/70 mt-2 leading-relaxed">Mudah diaplikasikan pada kemasan (dus sepatu, tote bag, stiker) maupun aset digital (avatar media sosial, banner e-commerce).</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-navy/10 shadow-xs">
+          <span class="text-xs font-bold text-teal-brand uppercase">05. Adaptable</span>
+          <h3 class="font-display text-lg font-bold text-navy mt-1">Mudah Dikembangkan</h3>
+          <p class="text-sm text-navy/70 mt-2 leading-relaxed">Dapat disederhanakan menjadi monogram inisial <strong>GKS</strong> dan dikembangkan ke kampanye tagar <strong>#StandoutWithGKS</strong>.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-navy/10 shadow-xs">
+          <span class="text-xs font-bold text-teal-brand uppercase">06. Protectable</span>
+          <h3 class="font-display text-lg font-bold text-navy mt-1">Berpotensi Dilindungi</h3>
+          <p class="text-sm text-navy/70 mt-2 leading-relaxed">Kombinasi <em>typography art</em> berbentuk siluet sepatu serta frasa tagline yang spesifik memiliki keunikan visual tinggi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-dark text-white/80 py-14 px-5 sm:px-8 border-t border-white/10">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div class="space-y-2">
+        <div class="inline-block bg-beige-light px-3.5 py-2 rounded-xl">
+          <img src="assets/images/logo-great-kicks-store.png" alt="Great Kicks Store" class="h-9 w-auto" />
+        </div>
+        <p class="text-sm text-white/70 pt-2">Bikin Step Makin Standout — Sneakers For Every Journey.</p>
+        <p class="text-xs text-white/50">IG / TikTok: @greatkicksstore &bull; www.greatkicks.id</p>
+      </div>
+
+      <div class="text-xs text-white/60 space-y-1 md:text-right">
+        <p class="font-semibold text-white/90">Tugas Strategy Brand Communication</p>
+        <p>Rangga Putra Ramadan (211231111) &bull; Ilmu Komunikasi</p>
+        <p>Universitas Dian Nusantara (UNDIRA) &bull; Dosen: Muhammad Rosyid</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Order / Inquiry Modal -->
+  <div id="order-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-dark/70 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-navy/10 relative">
+      <button onclick="closeOrderModal()" aria-label="Tutup" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-beige-light text-navy flex items-center justify-center hover:bg-navy hover:text-white transition-colors">
+        &times;
+      </button>
+      <span class="text-xs font-bold uppercase tracking-wider text-teal-brand">Fast Order Inquiry</span>
+      <h3 id="modal-product-name" class="font-display text-2xl font-bold text-navy mt-1">Sneakers Selection</h3>
+      <p class="text-xs text-navy/65 mt-1">Isi ukuran dan detail pesananmu untuk terhubung dengan admin Great Kicks Store.</p>
+
+      <form id="order-form" class="mt-5 space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-navy mb-1">Ukuran Sepatu (EU)</label>
+          <select id="shoe-size" class="w-full rounded-xl border border-navy/15 bg-beige-light/60 px-3.5 py-2.5 text-sm text-navy focus:outline-none focus:border-teal-brand">
+            <option value="39">EU 39</option>
+            <option value="40">EU 40</option>
+            <option value="41" selected>EU 41</option>
+            <option value="42">EU 42</option>
+            <option value="43">EU 43</option>
+            <option value="44">EU 44</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-navy mb-1">Nama Pemesan</label>
+          <input type="text" id="buyer-name" required placeholder="Masukkan namamu" class="w-full rounded-xl border border-navy/15 bg-beige-light/60 px-3.5 py-2.5 text-sm text-navy focus:outline-none focus:border-teal-brand" />
+        </div>
+        <button type="submit" class="w-full py-3 rounded-full bg-navy text-white font-semibold text-sm hover:bg-teal-brand transition-colors">
+          Konfirmasi Pesanan
+        </button>
+      </form>
+      <div id="order-success" class="hidden mt-4 p-4 rounded-2xl bg-teal-brand/10 border border-teal-brand/20 text-xs text-navy">
+        Pesanan berhasil dicatat! Tim <strong>@greatkicksstore</strong> siap memproses langkah barumu.
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
