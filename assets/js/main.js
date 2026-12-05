@@ -39,7 +39,7 @@ filterBtns.forEach(btn => {
   });
 });
 
-// Modal logic for direct WhatsApp order to Rangga (082125260809)
+// Modal logic for direct WhatsApp order (082125260809)
 const orderModal = document.getElementById('order-modal');
 const modalProductName = document.getElementById('modal-product-name');
 const modalProductPrice = document.getElementById('modal-product-price');
@@ -107,7 +107,7 @@ if (orderForm) {
     const buyerName = document.getElementById('buyer-name').value.trim();
     const buyerCity = document.getElementById('buyer-city').value.trim();
 
-    const message = `Halo Rangga (Great Kicks Store), saya ingin memesan:%0A%0A` +
+    const message = `Halo Great Kicks Store, saya ingin memesan:%0A%0A` +
       `• *Produk:* ${encodeURIComponent(selectedProduct)}%0A` +
       `• *Harga:* ${encodeURIComponent(selectedPrice)}%0A` +
       `• *Ukuran:* ${encodeURIComponent(size)}%0A` +
